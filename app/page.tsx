@@ -385,7 +385,8 @@ export default function V2() {
             <a href="#funkcje">Funkcje</a>
             <a href="#faq">FAQ</a>
             <a href={DOWNLOAD}>Pobierz</a>
-            <a href="#">Polityka prywatności</a>
+            <a href={asset("/privacy/")}>Polityka prywatności</a>
+            <a href={asset("/terms/")}>Regulamin</a>
           </nav>
           <a href="#" className={s.toTop}>
             Do góry ↑

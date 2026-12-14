@@ -782,7 +782,8 @@ export default function VersionB() {
             <a href="#funkcje">Funkcje</a>
             <a href="#plany">Plany</a>
             <a href="#faq">FAQ</a>
-            <a href="#">Polityka prywatności</a>
+            <a href={asset("/privacy/")}>Polityka prywatności</a>
+            <a href={asset("/terms/")}>Regulamin</a>
           </nav>
           <a href="#" className={s.toTop}>
             Do góry ↑
